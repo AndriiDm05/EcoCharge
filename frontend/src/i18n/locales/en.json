@@ -1,0 +1,139 @@
+{
+    "common": {
+        "language": "Language",
+        "loading": "Loading...",
+        "refresh": "Refresh data",
+        "hour_one": "{{count}} hour",
+        "hour_other": "{{count}} hours",
+        "today": "Today",
+        "tomorrow": "Tomorrow",
+        "dayAfterTomorrow": "Day after tomorrow",
+        "cancel": "Cancel",
+        "retry": "Try again"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "smartCharging": "Smart Charging",
+        "reservations": "Reservations"
+    },
+    "layout": {
+        "subtitle": "Smart EV Planner",
+        "tagline": "Charge smarter. Charge greener.",
+        "workspace": "Workspace",
+        "energyNetwork": "UK Energy Network",
+        "dataSource": "Carbon Intensity API"
+    },
+    "dashboard": {
+        "overview": "Overview",
+        "title": "Energy dashboard",
+        "description": "Plan a cleaner journey with smart energy insights.",
+        "forecast": "Energy forecast",
+        "forecastDescription": "UK electricity generation over the next three days.",
+        "insights": "Clean energy insights",
+        "cleanEnergy": "Clean energy",
+        "energyMix": "Energy mix",
+        "cleanestDay": "Cleanest day",
+        "noData": "No energy data available.",
+        "noForecast": "No energy forecast available.",
+        "partialData": "Partial data: {{available}}/{{expected}} intervals available.",
+        "loading": "Loading energy forecast...",
+        "error": "Failed to load energy data.",
+        "information": "Clean energy includes wind, solar, hydro, biomass and nuclear generation. Forecasts may change as new data becomes available. All dates and times are based on UK time.",
+        "bannerTitle": "Charge smarter. Drive greener.",
+        "bannerDescription": "Find the cleanest time to charge your electric vehicle.",
+        "findBestWindow": "Find best time"
+    },
+    "fuels": {
+        "biomass": "Biomass",
+        "coal": "Coal",
+        "gas": "Gas",
+        "hydro": "Hydro",
+        "imports": "Imports",
+        "nuclear": "Nuclear",
+        "other": "Other",
+        "solar": "Solar",
+        "wind": "Wind",
+        "oil": "Oil",
+        "unknown": "Unknown"
+    },
+    "smartCharging": {
+        "eyebrow": "Energy optimization",
+        "title": "Smart Charging",
+        "description": "Find the cleanest time to charge your electric vehicle.",
+        "duration": "Charging duration",
+        "durationDescription": "How long would you like to charge your vehicle?",
+        "hour_one": "hour",
+        "hour_other": "hours",
+        "analyzing": "Analyzing energy forecast...",
+        "findWindow": "Find best charging time",
+        "searching": "Searching for the cleanest charging window...",
+        "resultTitle": "Recommended charging window",
+        "resultDescription": "Best available energy forecast",
+        "cleanEnergy": "Average clean energy",
+        "startTime": "Start time · UK",
+        "endTime": "End time · UK",
+        "totalDuration": "Total charging duration:",
+        "bookWindow": "Book this charging window",
+        "information": "Recommendations are based on the highest average share of clean energy across continuous 30-minute forecast intervals for tomorrow and the day after tomorrow. Charging windows may extend across midnight. Charger availability is checked when booking. All times are displayed in UK time."
+    },
+    "reservations": {
+        "eyebrow": "Charging management",
+        "title": "Reservations",
+        "description": "Book a charger and manage your charging schedule.",
+        "loading": "Loading reservations...",
+        "noStations": "No charging stations available.",
+        "created": "Reservation created successfully.",
+        "cancelled": "Reservation cancelled successfully.",
+        "createdRefreshError": "Reservation was created, but the data could not be refreshed. Please refresh the page.",
+        "cancelledRefreshError": "Reservation was cancelled, but the data could not be refreshed. Please refresh the page.",
+        "form": {
+            "title": "Book a charger",
+            "description": "Schedule your next charging session.",
+            "station": "Charging station",
+            "startTime": "Start time (your local time)",
+            "duration": "Charging duration",
+            "summary": "Booking summary · UK time",
+            "start": "Start",
+            "end": "End",
+            "creating": "Creating reservation...",
+            "create": "Create reservation",
+            "selectStation": "Please select a charging station.",
+            "futureStart": "Reservation must start in the future.",
+            "invalidDuration": "Duration must be between 1 and 6 hours."
+        },
+        "list": {
+            "title": "My reservations",
+            "description": "Manage your charging sessions.",
+            "empty": "No reservations yet.",
+            "cancel": "Cancel reservation",
+            "cancelling": "Cancelling...",
+            "confirmCancel": "Cancel this reservation?",
+            "status": {
+                "confirmed": "Confirmed",
+                "completed": "Completed",
+                "cancelled": "Cancelled"
+            }
+        },
+        "calendar": {
+            "title": "Charging calendar",
+            "description": "View occupied charging windows. Times are shown in your local timezone.",
+            "filter": "Filter charging station",
+            "allStations": "All stations",
+            "start": "Start (UK)",
+            "end": "End (UK)"
+        }
+    },
+    "errors": {
+        "network": "Unable to connect to the server. Please check your internet connection.",
+        "timeout": "The request timed out. Please try again.",
+        "badRequest": "Invalid request. Please check the entered data.",
+        "unauthorized": "Unable to identify the user.",
+        "forbidden": "You do not have permission to perform this action.",
+        "notFound": "The requested resource was not found.",
+        "noChargingWindow": "No suitable charging window is available for the selected duration.",
+        "reservationConflict": "This charging station is already reserved during the selected time.",
+        "serverError": "A server error occurred. Please try again later.",
+        "serviceUnavailable": "The service is temporarily unavailable. Please try again later.",
+        "unexpected": "An unexpected error occurred."
+    }
+}

@@ -1,0 +1,143 @@
+{
+    "common": {
+        "language": "Język",
+        "loading": "Ładowanie...",
+        "refresh": "Odśwież dane",
+        "hour_one": "{{count}} godzina",
+        "hour_few": "{{count}} godziny",
+        "hour_many": "{{count}} godzin",
+        "hour_other": "{{count}} godziny",
+        "today": "Dzisiaj",
+        "tomorrow": "Jutro",
+        "dayAfterTomorrow": "Pojutrze",
+        "cancel": "Anuluj",
+        "retry": "Spróbuj ponownie"
+    },
+    "navigation": {
+        "dashboard": "Panel główny",
+        "smartCharging": "Inteligentne ładowanie",
+        "reservations": "Rezerwacje"
+    },
+    "layout": {
+        "subtitle": "Planer ładowania EV",
+        "tagline": "Ładuj inteligentnie. Ładuj ekologicznie.",
+        "workspace": "Panel nawigacyjny",
+        "energyNetwork": "Brytyjska sieć energetyczna",
+        "dataSource": "Carbon Intensity API"
+    },
+    "dashboard": {
+        "overview": "Przegląd",
+        "title": "Panel energetyczny",
+        "description": "Zaplanuj bardziej ekologiczną podróż dzięki inteligentnej analizie energii.",
+        "forecast": "Prognoza energetyczna",
+        "forecastDescription": "Produkcja energii elektrycznej w Wielkiej Brytanii w ciągu najbliższych trzech dni.",
+        "insights": "Analiza czystej energii",
+        "cleanEnergy": "Czysta energia",
+        "energyMix": "Miks energetyczny",
+        "cleanestDay": "Najczystszy dzień",
+        "noData": "Brak dostępnych danych energetycznych.",
+        "noForecast": "Brak dostępnej prognozy energetycznej.",
+        "partialData": "Niepełne dane: dostępnych {{available}}/{{expected}} przedziałów.",
+        "loading": "Ładowanie prognozy energetycznej...",
+        "error": "Nie udało się pobrać danych energetycznych.",
+        "information": "Czysta energia obejmuje energię wiatrową, słoneczną, wodną, jądrową oraz biomasę. Prognozy mogą ulegać zmianom wraz z pojawieniem się nowych danych. Wszystkie daty i godziny podawane są według czasu brytyjskiego.",
+        "bannerTitle": "Ładuj inteligentnie. Podróżuj ekologicznie.",
+        "bannerDescription": "Znajdź najbardziej ekologiczny czas na ładowanie samochodu elektrycznego.",
+        "findBestWindow": "Znajdź optymalny czas"
+    },
+    "fuels": {
+        "biomass": "Biomasa",
+        "coal": "Węgiel",
+        "gas": "Gaz",
+        "hydro": "Energia wodna",
+        "imports": "Import",
+        "nuclear": "Energia jądrowa",
+        "other": "Inne",
+        "solar": "Energia słoneczna",
+        "wind": "Energia wiatrowa",
+        "oil": "Ropa naftowa",
+        "unknown": "Nieznane"
+    },
+    "smartCharging": {
+        "eyebrow": "Optymalizacja energii",
+        "title": "Inteligentne ładowanie",
+        "description": "Znajdź najbardziej ekologiczny czas na ładowanie samochodu elektrycznego.",
+        "duration": "Czas ładowania",
+        "durationDescription": "Jak długo chcesz ładować swój pojazd?",
+        "hour_one": "godzina",
+        "hour_few": "godziny",
+        "hour_many": "godzin",
+        "hour_other": "godziny",
+        "analyzing": "Analizowanie prognozy energetycznej...",
+        "findWindow": "Znajdź optymalny czas ładowania",
+        "searching": "Wyszukiwanie najbardziej ekologicznego przedziału ładowania...",
+        "resultTitle": "Zalecany przedział ładowania",
+        "resultDescription": "Na podstawie najlepszej dostępnej prognozy energetycznej",
+        "cleanEnergy": "Średni udział czystej energii",
+        "startTime": "Czas rozpoczęcia · UK",
+        "endTime": "Czas zakończenia · UK",
+        "totalDuration": "Całkowity czas ładowania:",
+        "bookWindow": "Zarezerwuj ten przedział ładowania",
+        "information": "Rekomendacje opierają się na najwyższym średnim udziale czystej energii w ciągłych 30-minutowych przedziałach prognozy na jutro i pojutrze. Przedziały ładowania mogą obejmować północ. Dostępność stacji jest sprawdzana podczas rezerwacji. Wszystkie godziny podawane są według czasu brytyjskiego."
+    },
+    "reservations": {
+        "eyebrow": "Zarządzanie ładowaniem",
+        "title": "Rezerwacje",
+        "description": "Zarezerwuj stację ładowania i zarządzaj harmonogramem ładowania.",
+        "loading": "Ładowanie rezerwacji...",
+        "noStations": "Brak dostępnych stacji ładowania.",
+        "created": "Rezerwacja została utworzona pomyślnie.",
+        "cancelled": "Rezerwacja została anulowana pomyślnie.",
+        "createdRefreshError": "Rezerwacja została utworzona, ale nie udało się odświeżyć danych. Odśwież stronę.",
+        "cancelledRefreshError": "Rezerwacja została anulowana, ale nie udało się odświeżyć danych. Odśwież stronę.",
+        "form": {
+            "title": "Zarezerwuj stację ładowania",
+            "description": "Zaplanuj kolejną sesję ładowania.",
+            "station": "Stacja ładowania",
+            "startTime": "Czas rozpoczęcia (czas lokalny)",
+            "duration": "Czas ładowania",
+            "summary": "Podsumowanie rezerwacji · czas brytyjski",
+            "start": "Rozpoczęcie",
+            "end": "Zakończenie",
+            "creating": "Tworzenie rezerwacji...",
+            "create": "Utwórz rezerwację",
+            "selectStation": "Wybierz stację ładowania.",
+            "futureStart": "Rezerwacja musi rozpoczynać się w przyszłości.",
+            "invalidDuration": "Czas ładowania musi wynosić od 1 do 6 godzin."
+        },
+        "list": {
+            "title": "Moje rezerwacje",
+            "description": "Zarządzaj swoimi sesjami ładowania.",
+            "empty": "Nie masz jeszcze żadnych rezerwacji.",
+            "cancel": "Anuluj rezerwację",
+            "cancelling": "Anulowanie...",
+            "confirmCancel": "Czy chcesz anulować tę rezerwację?",
+            "status": {
+                "confirmed": "Potwierdzona",
+                "completed": "Zakończona",
+                "cancelled": "Anulowana"
+            }
+        },
+        "calendar": {
+            "title": "Kalendarz ładowania",
+            "description": "Sprawdź zajęte terminy ładowania. Godziny wyświetlane są w Twojej lokalnej strefie czasowej.",
+            "filter": "Filtruj stacje ładowania",
+            "allStations": "Wszystkie stacje",
+            "start": "Rozpoczęcie (UK)",
+            "end": "Zakończenie (UK)"
+        }
+    },
+    "errors": {
+        "network": "Nie można połączyć się z serwerem. Sprawdź połączenie internetowe.",
+        "timeout": "Przekroczono limit czasu żądania. Spróbuj ponownie.",
+        "badRequest": "Nieprawidłowe żądanie. Sprawdź wprowadzone dane.",
+        "unauthorized": "Nie można zidentyfikować użytkownika.",
+        "forbidden": "Nie masz uprawnień do wykonania tej operacji.",
+        "notFound": "Nie znaleziono żądanego zasobu.",
+        "noChargingWindow": "Brak odpowiedniego przedziału ładowania dla wybranego czasu trwania.",
+        "reservationConflict": "Wybrana stacja ładowania jest już zarezerwowana w tym przedziale czasowym.",
+        "serverError": "Wystąpił błąd serwera. Spróbuj ponownie później.",
+        "serviceUnavailable": "Usługa jest tymczasowo niedostępna. Spróbuj ponownie później.",
+        "unexpected": "Wystąpił nieoczekiwany błąd."
+    }
+}
